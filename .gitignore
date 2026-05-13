@@ -1,0 +1,20 @@
+# Python-un yaratdığı müvəqqəti keş faylları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual mühit (əgər yaratsan)
+.venv/
+venv/
+env/
+
+# VS Code-un daxili ayarları
+.vscode/
+
+# Test nəticələri və keşləri
+.pytest_cache/
+.coverage
+
+# Əməliyyat sistemi faylları
+Thumbs.db
+.DS_Store
